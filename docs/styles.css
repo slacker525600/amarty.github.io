@@ -74,3 +74,16 @@ a:visited {
 .top-links a:hover {
   background-color: rgba(255, 255, 255, 0.2);
 }
+
+}
+
+.sub-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 200;
+  font-family: Josefin Sans;
+  padding: 4px 6px;
+  border-radius: 2px;
+  transition: background-color 0.2s ease;
+}
+
