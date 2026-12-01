@@ -25,6 +25,13 @@ body {
   border-bottom: 1px solid rgba(255, 255, 255, 0.2);
   justify-content: center;
 }
+
+h1 {
+  font-weight: bold;
+  color: teal;
+  font-size: 100px;
+}
+
 /* Main Content Area */
 .main-content-1 {
   grid-column: 1;
