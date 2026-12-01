@@ -6,7 +6,7 @@
 }
 
 body {
-  font-family: system-ui, -apple-system, sans-serif;
+  font-family: system-ui, -apple-system, Josefin Sans;
   min-height: 100vh;
   background: linear-gradient(135deg, #000000 0%, #440077 50%, #000088 100%);  color: #ffffff;
   display: grid;
