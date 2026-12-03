@@ -10,7 +10,7 @@ body {
   min-height: 100vh;
   background: linear-gradient(135deg, #000000 0%, #440077 50%, #000088 100%);  color: #ffffff;
   display: grid;
-  grid-template-rows: 1fr 6fr;
+  grid-template-rows: 1fr 6fr .5fr;
   grid-template-columns: 1fr 1fr 1fr;
 }
 
@@ -75,8 +75,6 @@ a:visited {
   background-color: rgba(255, 255, 255, 0.2);
 }
 
-}
-
 .sub-links a {
   color: #ffffff;
   text-decoration: none;
@@ -87,3 +85,18 @@ a:visited {
   transition: background-color 0.2s ease;
 }
 
+svg.background {
+  z-index: 100;
+  grid-column: 1 / -1;
+  grid-row: 1 / -1;
+
+  background: white;
+
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #000000;
+  font-family: system-ui, -apple-system, sans-serif;
+
+  width: 100%;
+}
