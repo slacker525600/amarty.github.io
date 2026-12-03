@@ -50,6 +50,13 @@ h1 {
   padding: 32px;
 }
 
+.footer {
+  grid-column: 2;
+  grid-row: 3;  
+  padding: 32px;
+}
+
+
 .top-links {
   display: flex;
   gap: 5px;
