@@ -39,40 +39,43 @@
       <text visibilty="visible" id="earthText"  x="30" y="8" font-size="4" text-anchor="middle" fill="#000000">
         Earth
         <animate id="earthAnimate" attributeName="fill" from="#000000" to="#ffffff" fill="freeze" dur=".5s" repeatCount="1" />
-        <set attributeName="visibility" to="hidden" begin="3" />
+        <set attributeName="visibility" to="hidden" begin="2" />
       </text>
       <text visibilty="hidden" id="eText"  x="25.75" y="8" font-size="4" text-anchor="middle" fill="#FFFFFF">
         E
         <animate id="earthAnimate" attributeName="fill" from="#000000" to="#ffffff" fill="freeze" dur=".5s" repeatCount="1" />
         <set attributeName="fill" to="#FFFFFF" begin="3s" />
         <set attributeName="visibility" to="visible" begin="3" />
-        <animate id="eAnimate" attributeName="x" from="25.75" to="30" dur="1s" repeatCount="1" begin="3s" />
-        <set attributeName="visibility" to="hidden" begin="4" />        
+        <animate id="eAnimate" attributeName="x" from="25.75" to="30" dur="1s" repeatCount="1" begin="2.2"  fill="freeze" />
+        <set attributeName="visibility" to="hidden" begin="3.2" />        
       </text>
       <text visibilty="hidden" id="hText"  x="34.25" y="8" font-size="4" text-anchor="middle" fill="#FFFFFF">
         h
         <animate id="earthAnimate" attributeName="fill" from="#000000" to="#ffffff" fill="freeze" dur=".5s" repeatCount="1" />
         <set attributeName="fill" to="#FFFFFF" begin="3s" />
         <set attributeName="visibility" to="visible" begin="3" />
-        <animate id="hAnimate" attributeName="x" from="34.25" to="32" dur="1s" repeatCount="1"  begin="3s"/>
-        <set attributeName="visibility" to="hidden" begin="4" />
-      </text>
-      <text visibility="visible" id="withoutText" x="30" y="12" font-size="4" text-anchor="middle" fill="#FFFFFF">
-        without
-        <animate id="withoutAnimate" attributeName="fill" from="#ffffff" to="#000000" begin=".5s" dur=".5s" repeatCount="1" fill="freeze" />
-        <set attributeName="visibility" to="hidden" begin="3.1" />
-      </text>
-      <text visibility="visible"  id="artText"  x="30" y="16" font-size="4" text-anchor="middle" fill="#FFFFFF">
-        art
-        <animate id="artAnimate" attributeName="fill" from="#ffffff" to="#000000" begin="1s" dur=".5s" repeatCount="1" fill="freeze"  />
+        <animate id="hAnimate" attributeName="x" from="34.25" to="32" dur="1s" repeatCount="1"  begin="2.2" fill="freeze "/>
         <set attributeName="visibility" to="hidden" begin="3.2" />
       </text>
-      <text visibility="visible" id="isText"  x="30" y="20" font-size="4" text-anchor="middle" fill="#FFFFFF">
+      <text visibility="hidden" id="withoutText" x="30" y="12" font-size="4" text-anchor="middle" fill="#FFFFFF">
+        without
+        <set attributeName="visibility" to="visible" begin=".5" />
+        <animate id="withoutAnimate" attributeName="fill" from="#ffffff" to="#000000" begin=".75s" dur=".5s" repeatCount="1" fill="freeze" />
+        <set attributeName="visibility" to="hidden" begin="3.1" />
+      </text>
+      <text visibility="hidden"  id="artText"  x="30" y="16" font-size="4" text-anchor="middle" fill="#FFFFFF">
+        art
+        <set attributeName="visibility" to="visible" begin="1" />
+        <animate id="artAnimate" attributeName="fill" from="#ffffff" to="#000000" begin="1s" dur=".75s" repeatCount="1" fill="freeze"  />
+        <set attributeName="visibility" to="hidden" begin="3.2" />
+      </text>
+      <text visibility="hidden" id="isText"  x="30" y="20" font-size="4" text-anchor="middle" fill="#FFFFFF">
         is
-        <animate id="isAnimate" attributeName="fill" from="#ffffff" to="#000000" begin="1.5s" dur=".5s" repeatCount="1" fill="freeze" />
+        <set attributeName="visibility" to="visible" begin="1.5" />
+        <animate id="isAnimate" attributeName="fill" from="#ffffff" to="#000000" begin="1.5s" dur=".75s" repeatCount="1" fill="freeze" />
         <set attributeName="visibility" to="hidden" begin="3.3" />
       </text>
-      <set attributeName="visibility" to="hidden" begin="4" />
+      <set attributeName="visibility" to="hidden" begin="3.5" />
     </svg>
 
   <div class="header">
