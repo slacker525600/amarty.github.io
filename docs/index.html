@@ -6,17 +6,11 @@
 </head>
 
 <body >
-    <svg class="background" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 40">
-      <!-- goal here, make a series of animations that earth without art is eh
-       uh, timer, display true false
-       fade colors etc different locations
-       begin="earth.end"
-       -->
+    <!-- <svg class="intro" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 40">
       <text visibilty="visible" id="earthText"  x="30" y="8" font-size="4" text-anchor="middle" fill="#FFFFFF">
         Earth
         <animate id="earthAnimate" attributeName="fill" from="#ffffff" to="#000000" dur=".5s" repeatCount="1" />
         <set attributeName="visibility" to="hidden" begin="3" />
-
       </text>
       <text visibility="visible" id="withoutText" x="30" y="12" font-size="4" text-anchor="middle" fill="#FFFFFF">
         without
@@ -39,6 +33,44 @@
         <set attributeName="visibility" to="hidden" begin="3" />
       </text>
       <set attributeName="visibility" to="hidden" begin="3" />
+    </svg> -->
+
+    <svg class="intro" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 40">
+      <text visibilty="visible" id="earthText"  x="30" y="8" font-size="4" text-anchor="middle" fill="#000000">
+        Earth
+        <animate id="earthAnimate" attributeName="fill" from="#000000" to="#ffffff" fill="freeze" dur=".5s" repeatCount="1" />
+        <set attributeName="visibility" to="hidden" begin="3" />
+      </text>
+      <text visibilty="hidden" id="eText"  x="25.75" y="8" font-size="4" text-anchor="middle" fill="#FFFFFF">
+        E
+        <set attributeName="fill" to="#FFFFFF" begin="3s" />
+        <set attributeName="visibility" to="visible" begin="3" />
+        <animate id="eAnimate" attributeName="x" from="25.75" to="30" dur="1s" repeatCount="1" begin="3s" />
+        <set attributeName="visibility" to="hidden" begin="4" />        
+      </text>
+      <text visibilty="hidden" id="hText"  x="34.25" y="8" font-size="4" text-anchor="middle" fill="#FFFFFF">
+        h
+        <set attributeName="fill" to="#FFFFFF" begin="3s" />
+        <set attributeName="visibility" to="visible" begin="3" />
+        <animate id="hAnimate" attributeName="x" from="34.25" to="32" dur="1s" repeatCount="1"  begin="3s"/>
+        <set attributeName="visibility" to="hidden" begin="4" />
+      </text>
+      <text visibility="visible" id="withoutText" x="30" y="12" font-size="4" text-anchor="middle" fill="#FFFFFF">
+        without
+        <animate id="withoutAnimate" attributeName="fill" from="#ffffff" to="#000000" begin=".5s" dur=".5s" repeatCount="1" fill="freeze" />
+        <set attributeName="visibility" to="hidden" begin="3.1" />
+      </text>
+      <text visibility="visible"  id="artText"  x="30" y="16" font-size="4" text-anchor="middle" fill="#FFFFFF">
+        art
+        <animate id="artAnimate" attributeName="fill" from="#ffffff" to="#000000" begin="1s" dur=".5s" repeatCount="1" fill="freeze"  />
+        <set attributeName="visibility" to="hidden" begin="3.2" />
+      </text>
+      <text visibility="visible" id="isText"  x="30" y="20" font-size="4" text-anchor="middle" fill="#FFFFFF">
+        is
+        <animate id="isAnimate" attributeName="fill" from="#ffffff" to="#000000" begin="1.5s" dur=".5s" repeatCount="1" fill="freeze" />
+        <set attributeName="visibility" to="hidden" begin="3.3" />
+      </text>
+      <set attributeName="visibility" to="hidden" begin="4" />
     </svg>
 
   <div class="header">

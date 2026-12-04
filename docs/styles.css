@@ -92,18 +92,20 @@ a:visited {
   transition: background-color 0.2s ease;
 }
 
-svg.background {
+
+svg.intro {
   z-index: 100;
   grid-column: 1 / -1;
   grid-row: 1 / -1;
 
-  background: white;
+  background: black;
 
   align-items: center;
   justify-content: center;
   text-align: center;
-  color: #000000;
+  color: white;
   font-family: system-ui, -apple-system, sans-serif;
 
   width: 100%;
+  height: 100%;
 }
